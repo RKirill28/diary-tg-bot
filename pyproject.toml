@@ -1,0 +1,30 @@
+[project]
+name = "every-day-bot"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "roca"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "sqlalchemy (>=2.0.41,<3.0.0)",
+    "pydantic-settings (>=2.9.1,<3.0.0)",
+    "alembic (>=1.16.1,<2.0.0)",
+    "black (>=25.1.0,<26.0.0)",
+    "aiosqlite (>=0.21.0,<0.22.0)",
+    "pyright (>=1.1.403,<2.0.0)",
+    "aiogram (>=3.22.0,<4.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "every_day_bot", from = "src"}]
+
+[virtualenvs]
+in-project = true
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+
